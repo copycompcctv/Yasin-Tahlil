@@ -1,0 +1,5 @@
+{
+"name":"Yasin & Tahlil","short_name":"Yasin Tahlil","description":"Aplikasi Islami untuk Yasin, Tahlil, dan Al-Qur'an",
+"start_url":"./","display":"standalone","background_color":"#fbf8ef","theme_color":"#073b25",
+"icons":[{"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}

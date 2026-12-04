@@ -42,3 +42,10 @@ main{z-index:1;}
 .menu-card .art-quran{background-position:0 100%;}
 .menu-card .art-doa{background-position:100% 100%;}
 @media(max-width:700px){.menu-card .art{height:122px;flex-basis:122px;}}
+
+/* Reference-matched golden lanterns, cropped from the approved design */
+.hanging-lantern{top:-120px;width:65px;height:180px;background-image:url("./assets/lantern-pair.svg?v=1");background-repeat:no-repeat;background-size:200% 100%;filter:drop-shadow(0 3px 4px #94661e55);}
+.hanging-lantern.left{left:8%;background-position:0 0;}
+.hanging-lantern.right{right:8%;background-position:100% 0;}
+.hanging-lantern .chain,.hanging-lantern .lantern-body{display:none;}
+@media(max-width:700px){.hanging-lantern{top:-100px;width:48px;height:135px;background-size:200% 100%;}.hanging-lantern.left{left:5%;}.hanging-lantern.right{right:5%;}}

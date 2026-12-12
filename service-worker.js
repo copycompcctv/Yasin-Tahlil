@@ -1,5 +1,5 @@
-const CACHE='nur-yasin-tahlil-v7';
-const FILES=['./','./index.html','./style.css?v=7','./app.js?v=7','./manifest.webmanifest','./assets/icon.svg','./assets/yasin-3d.svg','./assets/tahlil-3d.svg','./assets/quran-3d.svg','./assets/doa-3d.svg'];
+const CACHE='nur-yasin-tahlil-v8';
+const FILES=['./','./index.html','./style.css?v=8','./app.js?v=8','./manifest.webmanifest','./assets/icon.svg','./assets/yasin-3d.svg','./assets/tahlil-3d.svg','./assets/quran-3d.svg','./assets/doa-3d.svg'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET')return;event.respondWith(caches.match(event.request).then(cached=>cached||fetch(event.request).then(response=>{if(response.ok&&new URL(event.request.url).origin===self.location.origin){const copy=response.clone();caches.open(CACHE).then(cache=>cache.put(event.request,copy));}return response;})));});

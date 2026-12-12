@@ -16,4 +16,4 @@ document.getElementById('navReading').addEventListener('click',()=>{setActive('r
 document.getElementById('allReadings').addEventListener('click',()=>{setActive('reading');showDialog('Semua bacaan','Pilih salah satu bacaan dari empat kategori di beranda.')});
 function setActive(key){document.querySelectorAll('.nav-item').forEach(item=>item.classList.toggle('active',item.dataset.nav===key))}
 document.querySelector('[data-nav="home"]').addEventListener('click',()=>{setActive('home');window.scrollTo({top:0,behavior:'smooth'})});
-if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js?v=4').catch(()=>{}))}
+if('serviceWorker'in navigator){window.addEventListener('load',()=>navigator.serviceWorker.register('./service-worker.js?v=8').catch(()=>{}))}

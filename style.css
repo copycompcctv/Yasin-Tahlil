@@ -29,3 +29,13 @@ dialog{border:1px solid #e6dcc1;border-radius:22px;padding:0;max-width:360px;wid
 .page-footer{margin:8px auto 0;max-width:520px;padding:17px 16px;border:1px solid #e9e4d5;border-radius:16px;background:linear-gradient(145deg,#fffefa,#f1efe5);box-shadow:0 5px 13px rgba(24,52,39,.06);color:#7f897e}
 .footer-mark{display:grid;place-items:center;width:35px;height:35px;border-radius:11px;background:linear-gradient(145deg,#2b7959,#0b3528);color:#f0d99f;box-shadow:0 4px 9px #0b352833,inset 0 1px #ffffff55}
 @media(max-width:700px){.brand-mark,.brand-mark img{width:38px;height:38px}.bottom-nav{height:80px;width:calc(100% - 24px);padding-left:10px;padding-right:10px;bottom:max(9px,env(safe-area-inset-bottom));border-radius:22px}.nav-item{min-width:61px;padding-left:7px;padding-right:7px}.nav-icon-wrap{width:35px;height:32px}.nav-item.active .nav-icon-wrap{width:41px;height:37px}.page-content{padding-bottom:28px}.page-footer{gap:9px}}
+
+/* v9 refinements: transparent brand mark + richer footer */
+.brand-mark{display:flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important}
+.brand-mark img{width:44px;height:44px;object-fit:contain;filter:none!important}
+.page-footer{position:relative;display:grid;grid-template-columns:42px 1fr;grid-template-rows:auto auto;align-items:center;column-gap:12px;row-gap:3px;margin:20px auto 12px;padding:14px 16px;border-radius:18px;border:1px solid #e5ddc7;background:linear-gradient(145deg,#fffef9 0%,#f1eddf 100%);box-shadow:0 10px 22px rgba(18,52,37,.10),inset 0 1px 0 #fff}
+.page-footer:before{content:"";position:absolute;inset:0;border-radius:18px;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.5),transparent 42%,rgba(185,151,85,.07))}
+.footer-mark{grid-row:1/3;width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#388765,#0b3528);color:#f5dfaa;font-size:20px;box-shadow:0 6px 12px rgba(6,45,31,.22),inset 0 1px 1px rgba(255,255,255,.45),inset 0 -3px 4px rgba(0,0,0,.15)}
+.page-footer>span:nth-child(2){font-size:10px;font-weight:700;color:#4d6858;line-height:1.45}
+.page-footer small{display:block;font-size:8px;letter-spacing:1.4px;color:#b08d4f}
+@media(max-width:700px){.brand-mark,.brand-mark img{width:40px;height:40px}.page-footer{margin-top:17px;padding:13px 14px}}

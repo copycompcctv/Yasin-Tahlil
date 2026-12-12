@@ -1,10 +1,17 @@
 {
-  "name":"Nur — Yasin & Tahlil",
-  "short_name":"Nur",
-  "description":"Ruang ibadah digital untuk Yasin, Tahlil, Al-Qur'an, dan doa.",
-  "start_url":"./",
-  "display":"standalone",
-  "background_color":"#fbfaf6",
-  "theme_color":"#0b3528",
-  "icons":[{"src":"./assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+  "name": "Nur — Yasin & Tahlil",
+  "short_name": "Nur",
+  "description": "Ruang ibadah digital untuk Yasin, Tahlil, Al-Qur'an, dan doa.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbfaf6",
+  "theme_color": "#0b3528",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
 }

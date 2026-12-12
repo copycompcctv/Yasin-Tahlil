@@ -1,30 +1,50 @@
 <!doctype html>
-<html lang="id"><head>
+<html lang="id">
+<head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#06452b"><meta name="description" content="Yasin, Tahlil, Al-Qur'an dan doa harian.">
-<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./assets/icon.svg"><link rel="stylesheet" href="./style.css?v=6">
-<title>Yasin &amp; Tahlil</title></head><body>
-<header class="topbar"><button class="header-action" id="menuBtn" aria-label="Menu">☰</button><div class="brand"><span class="brand-crescent">☪</span><span>YASIN &amp; TAHLIL</span></div><button class="header-action settings" id="settingsBtn" aria-label="Pengaturan">۞</button></header>
-<main>
-<section class="hero">
-<div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
-<div class="date-panel">
-<div class="hanging-lantern left"><span class="chain"></span><span class="lantern-body">✦</span></div>
-<div class="hanging-lantern right"><span class="chain"></span><span class="lantern-body">✦</span></div>
-<div class="panel-crescent">☾</div>
-<div class="date-line"><span>▦</span><b id="today">Memuat tanggal…</b></div>
-<div class="clock-line"><span>◷</span><strong id="clock">--:--:--</strong></div>
-<div class="blessing"><span>✧</span> Semoga hari Anda penuh keberkahan <span>✧</span></div>
-<div class="corner-pattern left-pattern"></div><div class="corner-pattern right-pattern"></div>
-</div></section>
-<section class="menu-grid" aria-label="Menu bacaan">
-<button class="menu-card" data-page="yasin"><div class="art art-yasin" role="img" aria-label="Kitab Yasin terbuka di atas rehal"></div><b>Surat Yasin</b><small>Arab • Latin • Arti</small></button>
-<button class="menu-card" data-page="tahlil"><div class="art art-tahlil" role="img" aria-label="Kitab Tahlil hijau berornamen emas"></div><b>Tahlil</b><small>Susunan bacaan</small></button>
-<button class="menu-card" data-page="quran"><div class="art art-quran" role="img" aria-label="Mushaf Al-Qur'an di atas rehal"></div><b>Al-Qur’an</b><small>30 Juz • 114 Surah</small></button>
-<button class="menu-card" data-page="doa"><div class="art art-doa" role="img" aria-label="Ilustrasi 3D kedua tangan berdoa"></div><b>Kumpulan Doa</b><small>Doa harian &amp; arwah</small></button>
+<meta name="theme-color" content="#0b3528"><meta name="description" content="Yasin, Tahlil, Al-Qur'an dan doa harian dalam satu aplikasi.">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./assets/icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./assets/icon.svg"><link rel="stylesheet" href="./style.css?v=7">
+<title>Nur • Yasin & Tahlil</title>
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar">
+  <a class="brand" href="./" aria-label="Nur beranda">
+    <span class="brand-mark"><img src="./assets/icon.svg" alt=""></span>
+    <span class="brand-copy"><strong>NUR</strong><small>YASIN &amp; TAHLIL</small></span>
+  </a>
+  <div class="header-actions">
+    <button class="icon-button" id="searchBtn" aria-label="Cari" title="Cari"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.6"/><path d="m16 16 5 5"/></svg></button>
+    <button class="icon-button" id="settingsBtn" aria-label="Pengaturan" title="Pengaturan"><svg viewBox="0 0 24 24"><path d="M12 8.2a3.8 3.8 0 1 0 0 7.6 3.8 3.8 0 0 0 0-7.6Z"/><path d="m19.4 13.5 1.1.9-1.7 3-1.4-.5a7.8 7.8 0 0 1-1.7 1l-.2 1.5h-3.5l-.3-1.5a7.8 7.8 0 0 1-1.7-1l-1.4.5-1.7-3 1.1-.9a7.4 7.4 0 0 1 0-2l-1.1-.9 1.7-3 1.4.5a7.8 7.8 0 0 1 1.7-1l.3-1.5h3.5l.2 1.5a7.8 7.8 0 0 1 1.7 1l1.4-.5 1.7 3-1.1.9a7.4 7.4 0 0 1 0 2Z"/></svg></button>
+  </div>
+</header>
+<main class="page-content">
+<section class="welcome">
+  <div class="welcome-copy"><span class="eyebrow"><i></i> RUANG IBADAH DIGITAL</span><h1>Assalamu’alaikum<span class="gold-dot">.</span></h1><p>Temukan ketenangan dalam setiap ayat dan doa.</p></div>
+  <div class="welcome-art" aria-hidden="true"><div class="art-orbit"></div><div class="art-crescent">☾</div><div class="art-star star-a">✦</div><div class="art-star star-b">✧</div><div class="art-dome"></div><div class="art-base"></div></div>
 </section>
-<section class="mosque-footer" aria-hidden="true"><div class="footer-arch"><svg viewBox="0 0 900 170" preserveAspectRatio="xMidYMax meet"><path d="M0 170V95Q90 95 160 75H350Q385 75 415 43Q450 5 485 43Q515 75 550 75H740Q810 95 900 95V170Z" fill="#07502f" stroke="#d8b052" stroke-width="4"/><path d="M395 75Q450 15 505 75" fill="none" stroke="#f2d37b" stroke-width="3"/><path d="M432 111V81Q450 62 468 81V111Z" fill="#e2c16b"/><path d="M450 62V45m-7 6q7-12 14 0" stroke="#e2c16b" stroke-width="3" fill="none"/><path d="M360 110V80l-8-8-8 8v30m216 0V80l-8-8-8 8v30M320 110V90l-7-8-7 8v20m292 0V90l-7-8-7 8v20" fill="#d6b15b"/><path d="M0 96Q90 95 160 75H350Q385 75 415 43Q450 5 485 43Q515 75 550 75H740Q810 95 900 96" fill="none" stroke="#f5d98a" stroke-width="2"/></svg><div class="footer-caption">بَارَكَ اللّٰهُ فِيْكُمْ</div></div></section>
-<footer class="copyright">Yasin &amp; Tahlil <span>•</span> Aplikasi Islami</footer>
+<section class="daily-card" aria-label="Tanggal dan waktu">
+ <div class="daily-top"><span class="daily-label"><span class="sun-icon">☼</span> HARI INI</span><span class="daily-date" id="today">Memuat tanggal…</span></div>
+ <div class="daily-bottom"><div><strong id="clock">--:--</strong><small>WAKTU SAAT INI</small></div><div class="daily-divider"></div><div class="daily-message"><span class="tiny-star">✦</span><span>Awali hari dengan<br><b>basmalah dan syukur.</b></span></div></div>
+ <div class="daily-glow"></div>
+</section>
+<section class="section-heading"><div><span class="eyebrow">IBADAH &amp; PEDOMAN</span><h2>Jelajahi bacaan</h2></div><button class="text-link" id="allReadings">Lihat semua <span>→</span></button></section>
+<section class="reading-grid" aria-label="Menu bacaan">
+<button class="reading-card featured" data-page="yasin"><span class="card-number">01</span><span class="reading-art"><img src="./assets/yasin-3d.svg" alt=""></span><span class="reading-info"><b>Surat Yasin</b><small>Arab • Latin • Terjemahan</small><span class="card-cta">Mulai membaca <i>↗</i></span></span></button>
+<button class="reading-card" data-page="tahlil"><span class="card-number">02</span><span class="reading-art"><img src="./assets/tahlil-3d.svg" alt=""></span><span class="reading-info"><b>Bacaan Tahlil</b><small>Susunan bacaan lengkap</small><span class="card-cta">Mulai membaca <i>↗</i></span></span></button>
+<button class="reading-card" data-page="quran"><span class="card-number">03</span><span class="reading-art"><img src="./assets/quran-3d.svg" alt=""></span><span class="reading-info"><b>Al-Qur’an</b><small>30 Juz • 114 Surah</small><span class="card-cta">Buka mushaf <i>↗</i></span></span></button>
+<button class="reading-card" data-page="doa"><span class="card-number">04</span><span class="reading-art"><img src="./assets/doa-3d.svg" alt=""></span><span class="reading-info"><b>Kumpulan Doa</b><small>Doa harian &amp; arwah</small><span class="card-cta">Lihat doa <i>↗</i></span></span></button>
+</section>
+<section class="quote-card"><span class="quote-mark">“</span><div><p>Ingatlah, hanya dengan mengingat Allah hati menjadi tenteram.</p><small>QS. Ar-Ra’d: 28</small></div><span class="quote-ornament">۞</span></section>
+<footer class="page-footer"><span class="footer-mark">نُوْرٌ</span><span>Semoga setiap langkah dilimpahi keberkahan.</span><small>NUR • YASIN &amp; TAHLIL</small></footer>
 </main>
-<dialog id="infoDialog"><div class="dialog-inner"><button class="close" id="closeDialog" aria-label="Tutup">×</button><h2 id="dialogTitle">Segera hadir</h2><p id="dialogText">Konten bacaan akan ditampilkan di sini.</p><button class="primary" id="okDialog">Mengerti</button></div></dialog>
-<script src="./app.js?v=6"></script></body></html>
+<nav class="bottom-nav" aria-label="Navigasi utama">
+<button class="nav-item active" data-nav="home"><svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1Z"/></svg><span>Beranda</span></button>
+<button class="nav-item" data-nav="reading" id="navReading"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21Z"/><path d="M4 5.5v13A2.5 2.5 0 0 1 6.5 16H20"/></svg><span>Bacaan</span></button>
+<button class="nav-item" data-nav="bookmark" id="bookmarkBtn"><svg viewBox="0 0 24 24"><path d="M6 4.5A1.5 1.5 0 0 1 7.5 3h9A1.5 1.5 0 0 1 18 4.5V21l-6-4-6 4Z"/></svg><span>Favorit</span></button>
+<button class="nav-item" data-nav="settings" id="navSettings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 3.1-.2-.1a1.7 1.7 0 0 0-1.8-.1 1.7 1.7 0 0 0-1 1.5v.2H9v-.2a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.8.1l-.2.1-1.8-3.1.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H3v-3.6h.2a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1 1.8-3.1.2.1a1.7 1.7 0 0 0 1.8.1 1.7 1.7 0 0 0 1-1.5v-.2h6v.2a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.1l.2-.1 1.8 3.1-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1h.2V14h-.2a1.7 1.7 0 0 0-1.5 1Z"/></svg><span>Setelan</span></button>
+</nav>
+</div>
+<dialog id="infoDialog"><div class="dialog-inner"><button class="close" id="closeDialog" aria-label="Tutup">×</button><span class="dialog-emblem">۞</span><h2 id="dialogTitle">Menu</h2><p id="dialogText"></p><button class="primary" id="okDialog">Mengerti</button></div></dialog>
+<script src="./app.js?v=7"></script>
+</body></html>
